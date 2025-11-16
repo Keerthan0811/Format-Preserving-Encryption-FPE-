@@ -1,0 +1,8 @@
+# No external dependencies required!
+# This project uses only Python standard library modules:
+# - tkinter (for GUI)
+# - hashlib (for cryptographic hashing)
+# - hmac (for HMAC operations)
+# - typing (for type hints)
+
+# Minimum Python version: 3.7
